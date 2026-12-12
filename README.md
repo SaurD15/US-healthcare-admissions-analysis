@@ -116,9 +116,9 @@ Cancer costs about **3x** as much as obesity per admission. Differences by age, 
 
 ## How to explore
 
-1. Open `excel/US_Healthcare_Data_Project.xlsx`. Sheets, in order: Cover, Raw Data, Data Dictionary, Cleaning Logs, Cleaned data, Sample Size, 1. Demographics, 2. Admission Type, 3. Cost Optimization, 4. Resource, Recommendations.
-2. Or load `data/cleaned/healthcare_cleaned.csv` into any tool (Excel, Power BI, Python, SQL).
+1. Open `excel/US_Healthcare_Data_Project.xlsx` in Microsoft Excel. This workbook holds the full analysis. Sheets, in order: Cover, Raw Data, Data Dictionary, Cleaning Logs, Cleaned data, Sample Size, 1. Demographics, 2. Admission Type, 3. Cost Optimization, 4. Resource, Recommendations.
+2. The CSV files in the `data/` folder are provided for reference. All analysis in this project was done in Excel.
 
 ## Author
 
-**[YOUR NAME]** · [LinkedIn](https://www.linkedin.com/in/your-profile) · [your.email@example.com]
+**[Saurabh Kumar]** · [LinkedIn] (www.linkedin.com/in/saurabh-kumar-558807247) · [saurabhkumar7337329@gmail.com]
